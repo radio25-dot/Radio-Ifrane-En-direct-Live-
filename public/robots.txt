@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://radio-ifrane.vercel.app/sitemap.xml
