@@ -1,0 +1,6 @@
+{
+  "name": "Radio Ifrane",
+  "description": "Webradio marocaine en streaming direct basée à Ifrane et fondée par Aziz Mustaphi. Lecteur radio rétro interactif et dossier éditorial sur l'histoire et la culture du Moyen Atlas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

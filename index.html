@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Radio Ifrane – Streaming Direct | Voix du Moyen Atlas</title>
+    <meta
+      name="description"
+      content="Écoutez Radio Ifrane en streaming direct. Fondée par Aziz Mustaphi, la radio marocaine du Moyen Atlas célèbre la culture, la musique et l'histoire d'Ifrane."
+    />
+    <meta
+      name="keywords"
+      content="Radio Ifrane, radio marocaine, streaming direct, Aziz Mustaphi, Ifrane Maroc, Moyen Atlas, radio en ligne Maroc, culture amazighe, webradio Ifrane, musique marocaine"
+    />
+    <meta name="author" content="Aziz Mustaphi – Radio Ifrane" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- OpenGraph -->
+    <meta property="og:locale" content="fr_MA" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Radio Ifrane" />
+    <meta property="og:title" content="Radio Ifrane – Streaming Direct | Voix du Moyen Atlas" />
+    <meta
+      property="og:description"
+      content="Écoutez Radio Ifrane en direct. Fondée par Aziz Mustaphi au cœur du Moyen Atlas, découvrez son lecteur radio vintage et son histoire culturelle."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Radio Ifrane – Streaming Direct | Voix du Moyen Atlas" />
+    <meta
+      name="twitter:description"
+      content="Écoutez Radio Ifrane en direct. Fondée par Aziz Mustaphi à Ifrane, Maroc : histoire, culture du Moyen Atlas et streaming audio continu."
+    />
+
+    <!-- Typography: Cormorant Garamond (Display/Editorial), Plus Jakarta Sans (Body/UI), JetBrains Mono (Dial/Tabular) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Structured Data (RadioStation & Editorial Article) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "RadioStation",
+            "@id": "#radio-ifrane",
+            "name": "Radio Ifrane",
+            "alternateName": "La Voix du Moyen Atlas",
+            "description": "Radio marocaine basée à Ifrane et fondée par Aziz Mustaphi, dédiée à la culture du Moyen Atlas, au patrimoine musical marocain et au dialogue citoyen en streaming direct.",
+            "inLanguage": "fr",
+            "founder": {
+              "@type": "Person",
+              "name": "Aziz Mustaphi"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Ifrane",
+              "addressRegion": "Fès-Meknès",
+              "addressCountry": "MA"
+            },
+            "areaServed": {
+              "@type": "Place",
+              "name": "Ifrane, Moyen Atlas, Maroc et diaspora mondiale"
+            },
+            "broadcastDisplayName": "Radio Ifrane Direct",
+            "potentialAction": {
+              "@type": "ListenAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://mustaphi.ai.studio//stream.mp3",
+                "actionPlatform": [
+                  "https://schema.org/DesktopWebPlatform",
+                  "https://schema.org/MobileWebPlatform"
+                ]
+              }
+            }
+          },
+          {
+            "@type": "Article",
+            "headline": "Radio Ifrane : Histoire, héritage d'Aziz Mustaphi et rayonnement culturel du Moyen Atlas",
+            "description": "Portrait éditorial et historique de Radio Ifrane, fondée par Aziz Mustaphi au cœur des cèdres d'Ifrane au Maroc.",
+            "inLanguage": "fr",
+            "author": {
+              "@type": "Organization",
+              "name": "Rédaction Radio Ifrane"
+            },
+            "publisher": {
+              "@id": "#radio-ifrane"
+            },
+            "about": [
+              "Radio Ifrane",
+              "Aziz Mustaphi",
+              "Culture marocaine",
+              "Moyen Atlas",
+              "Radiodiffusion au Maroc"
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#FBF9F5] text-[#1C1917] antialiased selection:bg-[#C8231C]/15 selection:text-[#1C1917]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
